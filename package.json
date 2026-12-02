@@ -1,0 +1,15 @@
+{
+  "name": "rtl-gds-chip-ai-agent",
+  "version": "1.0.0",
+  "description": "Autonomous RTL-to-GDSII Chip AI Agent with Verilog synthesis, simulation, Sky130 PnR, binary GDSII export, OpenLane integration, and interactive layout studio.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "build": "node scripts/build-standalone.mjs",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
